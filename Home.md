@@ -39,7 +39,7 @@ S.Victor
 * [[Set-initial-garage-position-in-AIW]]
 * [[Customize-driving-line-texture]]
 
-# Modding tools written by me
+# Modding tools
 * [rF2CarIconGenerator](https://github.com/s-victor/rF2CarIconGenerator)
 * [rF2ImpulseTachGenerator](https://github.com/s-victor/rF2ImpulseTachGenerator)
 * [rF2RippleMapDescriptorEditor](https://github.com/s-victor/rF2RippleMapDescriptorEditor)
