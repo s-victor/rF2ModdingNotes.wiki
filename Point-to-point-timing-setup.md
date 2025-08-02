@@ -4,7 +4,7 @@ Here are some notes related to the point to point timing sectors setup.
 
 # Basic setup
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/tracktiming/track_timing_001.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/tracktiming/track_timing_001.jpg)
 
 There should be at least 1 meter gap between each alt sector/finish mesh. AIW could be tricky to set up.
 
@@ -25,7 +25,7 @@ There are some exploits related to the basic setup, where drivers could take adv
 
 The exploit involves driving across xFinishalt to trigger a new lap timing, then driving backward past xSector1alt, and again driving forward through xSector1alt > xSector2alt > xFinishalt, which counts as a full lap and results cheated lap time.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/tracktiming/track_timing_002.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/tracktiming/track_timing_002.jpg)
 
 ## Workaround
 
@@ -44,7 +44,7 @@ One workaround is to place an additional invisible wall that blocks the path to 
 
 The final setup would look like following:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/tracktiming/track_timing_003.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/tracktiming/track_timing_003.jpg)
 
 (there are a few track mods currently using similar workaround, such as DJCruicky's Nords and Targa florio.)
 

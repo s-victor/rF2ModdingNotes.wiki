@@ -4,7 +4,7 @@ This guide provides basic methods for creating PBR Material (textures) from scra
 
 Before start, here is a reference sheet to help visualize the usage of basic PBR textures in RF2:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_reference_sheet_v1.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_reference_sheet_v1.jpg)
 
 The basic material creation is to individually adjust 3 color channels (RGB). Those channels are in grey scale, which means you only manipulate the light/darkness of each channel.
 
@@ -16,7 +16,7 @@ In the following guide, I'll be using a caravan model I made as an example.
 ---
 Open 3D model, and switch to "UV Editing" tab at top. Assume the 3D model already has a "UV map". If not, there are many UV mapping tutorials can be found from online video websites. Sometimes we may also want to place and map AO in one of the secondary UV channels (optional), so you can have a different UV map for other materials.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_bake_ao_001.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_bake_ao_001.jpg)
 
 Important note for using official material editor:
 
@@ -28,7 +28,7 @@ Also one of the biggest difference between old shaders (that stored inside GMT f
 ---
 Select all objects, press "Tab" key to enter edit mode, then press "A" to select all mesh. On the left side menu, select "UV > Export UV Layout" (wireframe, also useful as skin template), which will be used later for painting albedo texture and materials. Set output "Fill Opacity" to 0 and save as "PNG".
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_bake_ao_002.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_bake_ao_002.jpg)
 
 3
 ---
@@ -40,13 +40,13 @@ On the right side panel, switch to "Render Properties" vertical tab, set "Render
 
 You can also select "ao_map" and see the baked image from "Image Editor" on the left side.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_bake_ao_003.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_bake_ao_003.jpg)
 
 5
 ---
 Once baking is done, from "Image Editor" menu select "Image > Save", and save image as "TGA" format. You can also preview AO map by connecting "ao_map" color node to "Principled BSDF" color node.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_bake_ao_004.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_bake_ao_004.jpg)
 
 6
 ---
@@ -64,13 +64,13 @@ Open "ao_map" TGA file in GIMP that we just baked and saved.
 ---
 Switch to Channel tab on the layer panel, click on a channel to mark it "deselected". Here we need to mark Green & Blue channels "deselected" first, then on the left side panel, set color foreground to white, and background to black. Next, from main menu, select "Edit > Fill with FG color". Once done, mark Red channel "deselected", Blue channel "selected", and from main menu, select "Edit > Fill with BG color".
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_aos_005.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_aos_005.jpg)
 
 3
 ---
 The AO specular map is now finished, before exporting, there is also an optional gamma correction step that you can do to AO map (Green channel), depends on the AO map color. The gamma correction can be done by adjusting "gamma" value in "Levels" dialog. The specular map (red channel) strength can also be manually tweaked, but usually not necessary.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_aos_006.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_aos_006.jpg)
 
 Last, save the file with "_Aos.tga" suffix, and be ready to convert to dds using rF2 official "MapConverter".
 
@@ -88,7 +88,7 @@ Create a set of new texture pattern layers that fill entire image, which will be
 ---
 "Merge" or "flatten" this texture pattern into a single layout image, then convert it to "grey scale".
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_mr_007.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_mr_007.jpg)
 
 4
 ---
@@ -100,7 +100,7 @@ Mark Green channel "selected", and all other channels "deselected", and toggle o
 
 In this case, I first use "Colors > Invert" from main menu to invert the pattern, then open Levels dialog to darken overall pattern brightness according to the reference sheet (lighter = less smoothness, darker = more smoothness, since vehicle body here is made of metal with paint that has more smoothness, so darker is preferred).
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_mr_008.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_mr_008.jpg)
 
 6
 ---
@@ -114,11 +114,11 @@ For example, window material has almost perfect smoothness, so the green channel
 
 Last, save the file with "_Mr.tga" suffix, and be ready to convert to dds using rF2 MapConverter. The final metallic roughness map will look like following (with all channels set to visible).
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_mr_009.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_mr_009.jpg)
 
 Final in-game effects using IBL standard shader:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_preview_001.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_preview_001.jpg)
 
 # Normal Map Creation
 
@@ -130,25 +130,25 @@ In this case I will be creating new normal map using "GIMP + AwesomeBump", which
 ---
 Create a new texture that is same size as "Albedo map". Create a new set of texture pattern (similar to how we did with metallic roughness map). Since the vehicle body surface paint usually has a lot small and subtle unevenness, I use one of the Noise filter in GIMP to generate those details (with a bit blur filter and scale). I made several layers with different composition to fine tuning and keep the details subtle.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_nm_010.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_nm_010.jpg)
 
 2
 ---
 Manually add some details such as body seam which is not available from low poly model. This can be done by drawing some stroke line using "Paths Tool" on top of the pattern.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_nm_011.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_nm_011.jpg)
 
 3
 ---
 Once all done, merge all layers and export the image. Open image in "AwesomeBump", toggle on "Enable preview", then adjust each details setting.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_nm_012.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_nm_012.jpg)
 
 Last, save the file with _Nm.tga suffix, and be ready to convert to dds using rF2 MapConverter.
 
 Final results with manually painted normal details look like following:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_preview_002.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_preview_002.jpg)
 
 # Using GIMP layer compositing to mix Metallic & Roughness Map
 
@@ -158,7 +158,7 @@ However, this method is not flexible enough, and does not allow more complex mat
 
 One of the alternative ways to create Metallic & Roughness Map is by using GIMP "layer compositing", which allows two completely different pattern textures to be mixed together.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_create_mr_mix.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_create_mr_mix.jpg)
 
 01. Create a new layer group called "Roughness".
 
@@ -190,38 +190,38 @@ Here are some steps to setup & preview PBR material in Blender using the texture
 ---
 Switch to "Shading" tab at top. In "Shader Editor" area, press "Shift + A" to add a new "Image Texture" node as shown below. Then click Open button to load Albedo texture from file.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_blender_view_001.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_blender_view_001.jpg)
 
 2
 ---
 Repeat first step until all 4 textures (Albedo, Aos, Mr, Nm) are added. And set Color Space to linear for Aos, Mr, Nm maps (keep Albedo as sRGB).
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_blender_view_002.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_blender_view_002.jpg)
 
 3
 ---
 Press "Shift + A" to add a "UV Map" node as shown below. If you have multiple UV channels for different textures, add more "UV Map" nodes corresponds to the UV channels. In this case, I have 2 UV channels named AOSpec & Albedo. Then connect those UV to corresponds "Image Texture" Vector.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_blender_view_003.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_blender_view_003.jpg)
 
 4
 ---
 Press "Shift + A" to add two "Separate RGB" (or Separate Color) nodes as shown below. Next, connect Aos & Mr "Image Texture" color to "Separate RGB". Then from metal roughness' "Separate RGB node", connect "R" of to Metallic, and "G" to Roughness on "Principled BSDF" node.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_blender_view_004.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_blender_view_004.jpg)
 
 5
 ---
 Press "Shift + A" to add a "MixRGB" (or Mix Color) node as shown below. Set mix mode to "Multiply", and Fac to 1.0. Next, connect Albedo "Image Texture" color to "Color 1" on "MixRGB" node, and from AO specular's "Separate RGB node", connect "G" to "Color 2" on "MixRGB" node. Then connect "MixRGB" color to "Base Color" on "Principled BSDF" node.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_blender_view_005.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_blender_view_005.jpg)
 
 6
 ---
 Press "Shift + A" and add a "Normal Map" node. Connect Normal map "Image Texture" color to "Normal Map" node color. Then connect "Normal Map" Normal to Normal on "Principled BSDF" node.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_blender_view_006.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_blender_view_006.jpg)
 
 Final shader nodes & preview results:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrmaterial/pbr_blender_view_007.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrmaterial/pbr_blender_view_007.jpg)

@@ -8,13 +8,13 @@ From main menu "Import as Objects" to import all objects.
 ---
 Switch to Edit tab, from Object Centers dropdown list, select Center Objects Pivots.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/vehicle/center_pivot_points_001.png)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/vehicle/center_pivot_points_001.png)
 
 3
 ---
 Select all objects by click All Visible button(or use Alt+A), select Objects > Set Tags
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/vehicle/center_pivot_points_002.png)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/vehicle/center_pivot_points_002.png)
 
 4
 ---

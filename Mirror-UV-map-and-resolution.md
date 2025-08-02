@@ -10,7 +10,7 @@ First, need to determine view angle of the mirror. A good mirror.bmp with more g
 
 Usually side mirror should have UV map located at the edge of center area, opposite to what may seems to be the logical Left & Right position (which are actually viewing the far side areas). Below illustration should help with understanding:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/vehicle/rear_mirror_001.png)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/vehicle/rear_mirror_001.png)
 
 ## Mirror resolution
 

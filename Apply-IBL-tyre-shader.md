@@ -8,7 +8,7 @@ Note: it is also possible to do this using rF2 "materialeditor". Also recommende
 ---
 Open tyre gmt in 3dsimed, then open Material Edit panel, and find tyre materials. Depends on mod, sometimes mod can have tyre tread & tyre wall as separated materials, so you will have to repeat this process for each tyre materials. Also careful editing is needed to make sure you don't miss a parameter which could result wrong visual effect.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_001.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_001.jpg)
 
 2
 ---
@@ -25,7 +25,7 @@ In this example of T280, those 5 channels & corresponding texture names of "Defo
 
 Now we need to change "DirectX Shader" to "IBL - Car Tyre". Once done, you will see that active channel numbers become six (note: the sixth channel is not used).
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_002.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_002.jpg)
 
 3
 ---
@@ -68,7 +68,7 @@ The whole process will look like following:
 * channel 4: t280_ttread_damage_s.dds -> t280_ttread_damage_s.dds (no change)
 * channel 5: t280_ttread_damage_b.dds -> t280_ttread_damage_b.dds (no change)
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_003.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_003.jpg)
 
 Repeat above channel editing until all tyre materials are set correctly. Then just save the new tyre gmt to mod folder.
 
@@ -76,7 +76,7 @@ Important note 1: if tyre gmt has pivot point setting, and they are opened as "o
 
 Important note 2: You may also need to check UV channel scale, make sure UV channel 1, 2, 3 have set correct Scale value. Usually UV Scale value should be set to 1, unless mod is using a different UV map for damage/spec/bump map. Scale value must not be 0, otherwise tyre material will not show correctly.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_004.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_004.jpg)
 
 4
 ---
@@ -92,21 +92,21 @@ The textures that we are going to edit in this example:
 ---
 First, we will be editing AlbedoRoughMap, load t280_ttread.dds in GIMP (delete mipmap if any). You may also need to make sure that main layer already has alpha channel (if not, Right Click on main layer, select "Add Alpha Channel"). Then duplicate main layer as below:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_005.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_005.jpg)
 
 Select duplicated layer ("main surface copy" in this case), apply Desaturate from menu Colors.
 
 Then open Levels... from menu Colors, adjust Output Levels such as following (just an example), so that the image is closer to middle grey. You have to be careful when adjust "Low Output" & "High Output" values(if they are too close to each other, whole image will become flat grey, and details will be lost).
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_006.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_006.jpg)
 
 Next, we switch to Channels panel, Right Click on any of the 3 main channel, select "Channel to Selection".
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_007.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_007.jpg)
 
 Switch back to Layers panel, delete duplicated layer ("main surface copy"), then Press Delete key one time from keyboard. Now you will see that texture becomes transparent, which we have just applied new roughness on the texture. The less opacity, the more smoothness.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_008.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_008.jpg)
 
 Note 1: you will probably need to play with Level settings to find best opacity for your mod. Remember to save Level settings as preset, so can be reused later.
 
@@ -120,7 +120,7 @@ Now we need to adjust AoSpecularMap & damageAoSpecularMap.
 
 Load spec map texture t280_ttread_s.dds in GIMP. Desaturate first, then open Levels, and adjust it until it looks mostly white, while still has some details (any other brightness adjusting methods will work too). You will need to do some test to find best value.
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_009.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_009.jpg)
 
 And repeat above process for every AoSpecularMap & damageAoSpecularMap textures.
 
@@ -130,6 +130,6 @@ Note: you can also save them as old DXT5 (for AlbedoRoughMap) and DXT1 (AoSpecul
 
 Now load up car again in DevMode, this time the tyre should have proper spec & rough effect:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/pbrtyre/pbr_tyre_010.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/pbrtyre/pbr_tyre_010.jpg)
 
 Note: it is also possible to adjust & add roughness without editing AlbedoRoughMap (by using materialeditor), but the results may not be as good as manually editing each texture.

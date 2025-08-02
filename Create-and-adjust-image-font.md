@@ -9,9 +9,9 @@ FONT image consists many grids, usually draw with blue lines, each grid represen
 Characters boundary and text alignment are controlled by a single dot pixel at the top of the frame, usually purple color. The dot of the first grid controls how text will align, you may have to do some testing to find best position (dot at left side = left align, right side = right align, and in the middle you can tweak center align).
 Also, there must be a single pixel dot at the bottom of last grid, otherwise text alignment will fail to work (and possibly other unwanted results), as below pics show:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/vehicle/hud_font_001.png)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/vehicle/hud_font_001.png)
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/vehicle/hud_font_002.png)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/vehicle/hud_font_002.png)
 
 FONT image does not require to have full character grids drawn on the image.
 

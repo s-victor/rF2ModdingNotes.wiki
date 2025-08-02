@@ -12,15 +12,15 @@ In this example, there are 12 frames, which results 12 wing models(as frames), a
 
 Final model & single wing UV map:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/animation/anim_bird_001.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/animation/anim_bird_001.jpg)
 
 Final UV map & texture of all wings objects in GIMP:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/animation/anim_bird_002.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/animation/anim_bird_002.jpg)
 
 Final exported texture sequence:
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/animation/anim_bird_003.jpg)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/animation/anim_bird_003.jpg)
 
 And material(JSON) setting for wings:
 * "FrameCount" is the number of available texture sequence, which is 12 in this case.
@@ -76,6 +76,6 @@ Example of animation code in JSON file:
 
 How animation plays in Dundrod 1955 (with additional pivot point rotation animation):
 
-![image](https://github.com/s-victor/rF2ModdingNotes/raw/master/images/animation/anim_bird_preview.gif)
+![image](https://raw.githubusercontent.com/s-victor/rF2ModdingNotes/master/images/animation/anim_bird_preview.gif)
 
 Finally, if there are a pack of seagulls, the above material can be duplicated with different "Rate" or "Sequence" setting for different seagulls to generate more randomness and dynamic animation, which also makes this method more flexible.
